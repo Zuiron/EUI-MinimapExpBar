@@ -1,0 +1,19 @@
+## Interface: 16001
+## Title: |cff0cd29fEUI|r-MinimapExpBar
+## Notes: An animated experience bar that wraps around the EllesmereUI minimap, with XP bubbles and flying orbs. Settings live inside EllesmereUI. /expbar
+## Author: Zuiron
+## X-Credits: Made with Claude Opus 5.6 (AI)
+## Version: 1.8.3
+## Category: |cff0cd29fEllesmere|rUI
+## IconTexture: Interface\AddOns\EUI-MinimapExpBar\Media\icon
+## Dependencies: EllesmereUI
+## OptionalDeps: EllesmereUIMinimap, ZulUI, !ZulUI_Media
+## SavedVariables: EUIMinimapExpBarDB
+
+Core.lua
+Shape.lua
+Bar.lua
+Particles.lua
+Gain.lua
+GameText.lua
+Options.lua

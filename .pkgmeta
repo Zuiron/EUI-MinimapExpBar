@@ -1,0 +1,8 @@
+package-as: EUI-MinimapExpBar
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+ignore:
+  - README.md
